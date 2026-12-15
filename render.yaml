@@ -1,0 +1,33 @@
+# Blueprint de Render (opcional): permite crear el servicio con "New → Blueprint" apuntando a este repositorio.
+# También puedes crear el Web Service a mano con los mismos valores (ver docs/DESPLIEGUE-NUBE.md).
+# Las variables con "sync: false" NO se guardan aquí: Render te las pide al crear el servicio (secretos).
+services:
+  - type: web
+    name: solicitudes-api
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI        # cadena de MongoDB Atlas (secreto)
+        sync: false
+      - key: JWT_SECRET         # lo genera Render al crear el servicio (secreto)
+        generateValue: true
+      - key: CORS_ORIGIN        # URL de Vercel, sin barra final: https://tu-app.vercel.app
+        sync: false
+      - key: DEMO_USER_EMAIL    # correo del administrador inicial
+        sync: false
+      - key: DEMO_USER_PASSWORD # contraseña del administrador inicial (secreto)
+        sync: false
+      - key: DEMO_USER_NAME
+        value: Administrador
+      - key: COOKIE_SAMESITE
+        value: lax
+      - key: LOG_LEVEL
+        value: info
