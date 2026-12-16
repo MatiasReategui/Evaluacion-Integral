@@ -140,8 +140,6 @@ VERIFY_EMAIL=<correo-admin> VERIFY_PASSWORD=<clave-admin> \
 5. En *DevTools → Application → Cookies* verificar `HttpOnly`, `Secure` y `SameSite`; en *Network* revisar las cabeceras de seguridad.
 
 
-> No se publican contraseñas, tokens, credenciales ni datos sensibles en este repositorio.
-
 ---
 
 ## 4. Conclusiones
