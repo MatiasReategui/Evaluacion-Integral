@@ -4,7 +4,7 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://evaluacion-integral.onrender.com/api/:path*" }, 
+    { "source": "/api/:path*", "destination": "https://evaluacion-integral-i0d3.onrender.com/api/:path*" },
     { "source": "/((?!api/).*)", "destination": "/index.html" }
   ],
   "headers": [
