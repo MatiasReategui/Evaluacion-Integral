@@ -47,8 +47,8 @@ Decisiones técnicas principales (justificación completa en `docs/`):
 
 | Componente | URL |
 |---|---|
-| Frontend (Vercel) | [PEGAR AQUÍ LA URL DE VERCEL] |
-| Backend (Render) — `GET /health` | [PEGAR AQUÍ LA URL DE RENDER] |
+| Frontend (Vercel) | https://evaluacion-integral-azure.vercel.app/ |
+| Backend (Render) — `GET /health` | https://evaluacion-integral.onrender.com/health |
 | Base de datos | MongoDB Atlas (cluster M0, base `solicitudes`; sin URL pública) |
 
 
