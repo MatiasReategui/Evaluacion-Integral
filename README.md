@@ -144,11 +144,7 @@ VERIFY_EMAIL=<correo-admin> VERIFY_PASSWORD=<clave-admin> \
 
 ---
 
-## 4. Evidencias
-
----
-
-## 5. Conclusiones
+## 4. Conclusiones
 
 1. Desplegar en la nube obliga a considerar lo que en local no se ve: variables de entorno por servicio, el orden de despliegue (Atlas → Render → Vercel → `CORS_ORIGIN`) y que el plan gratuito de Render "duerme" el backend.
 2. Que el navegador hable solo con Vercel (*rewrite* de `/api`) simplificó la seguridad: la cookie de sesión es de primera parte, funciona en todos los navegadores y no hace falta abrir CORS más de lo necesario.
